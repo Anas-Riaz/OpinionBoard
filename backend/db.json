@@ -1,0 +1,32 @@
+{
+  "opinions": [
+    {
+      "id": 1748111185633,
+      "votes": 1,
+      "userName": "FedExEmployee",
+      "title": "useFormStatus Hook",
+      "body": "using the useFormStatus Hook to retrieve the value of pending attribute which will tell if the current form is being submit or not by returning true or false value. \n\nNote: Must use \"useFormStatus\" hook inside nested component.\n\nexample : created \"Submit\" component and call it in \"newOpinions\" component\n                   nested component is \"Submit\""
+    },
+    {
+      "id": 1745783098302,
+      "votes": 1,
+      "userName": "FedExEmployee",
+      "title": "Learning Asynchronous Form Action",
+      "body": "using backend to send the Form Data"
+    },
+    {
+      "id": 1,
+      "userName": "Maximilian Schwarzmüller",
+      "title": "Do yourself a favor and learn React!",
+      "body": "React is an amazing JavaScript library!\n\nDespite all it's shortcomings.",
+      "votes": 3
+    },
+    {
+      "id": 2,
+      "userName": "Maximilian Schwarzmüller",
+      "title": "React has more depth than you might first think!",
+      "body": "React is a great library to learn, but it's not just about the basics. Dive deeper!\nFor example with this course!",
+      "votes": 1
+    }
+  ]
+}
